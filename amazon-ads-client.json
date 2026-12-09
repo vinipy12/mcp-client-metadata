@@ -1,0 +1,8 @@
+{
+  "client_id": "https://vinipy12.github.io/mcp-client-metadata/amazon-ads-client.json",
+  "client_name": "TrafiFlow MCP client (Trafilea internal test)",
+  "redirect_uris": ["http://localhost:3031/callback", "http://127.0.0.1:3031/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
